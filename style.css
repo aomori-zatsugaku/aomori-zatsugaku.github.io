@@ -249,9 +249,8 @@ h1,h2,h3,.lead,.hero .in>p,.ans p,.cats span,.btn span,.say p,figcaption,.steps 
 .body .note{margin:10px 0 0;font-size:14px;line-height:1.6;text-align:center}
 /* 「もっと青森を知りたい方へ」：文を入れるのは「青森の雑学だより」のはがきだけ。InstagramとYouTubeはアイコンだけ（2026-12-30） */
 .ml .btn.line{width:100%;font-size:18px;min-height:58px}.ml form{margin-top:20px}
-.icons{display:flex;justify-content:center;gap:22px;margin:30px 0 0;padding:0;list-style:none}.icons .hi{width:72px;height:72px;box-shadow:0 5px 0 var(--n);transition:transform .12s,box-shadow .12s}.icons .hi .ic{width:38px;height:38px}.icons .hi:active{transform:translateY(4px);box-shadow:0 1px 0 var(--n)}
+.icons{display:flex;justify-content:center;gap:22px;margin:30px 0 0;padding:0;list-style:none}.icons .hi{display:grid;place-items:center;width:132px;height:132px;background:#fff;border:3px solid var(--n);border-radius:30px;box-shadow:0 6px 0 var(--n);transition:transform .12s,box-shadow .12s}.icons .hi svg{display:block;width:84px;height:auto}.icons .logo-youtube svg{width:100px}.icons .hi:active{transform:translateY(4px);box-shadow:0 1px 0 var(--n)}
 /* メディア一覧は、上に同じ案内があるので下の欄を出さない */
 [data-page=connect] .join h2,[data-page=connect] .ml,[data-page=connect] .icons,[data-page=connect] .ml2{display:none}[data-page=connect] .join>.in{padding-block:0;min-height:24px}
-.icons .h-instagram{background:#C13584}.icons .h-youtube{background:#D4301F}
 body[data-page=connect] .r-boat,[data-page=connect] .r-boat{display:none}
 #work .use{word-break:keep-all;margin:16px 0 0;font-size:14px;line-height:1.7}
