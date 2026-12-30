@@ -254,4 +254,4 @@ h1,h2,h3,.lead,.hero .in>p,.ans p,.cats span,.btn span,.say p,figcaption,.steps 
 [data-page=connect] .join h2,[data-page=connect] .ml,[data-page=connect] .icons,[data-page=connect] .ml2{display:none}[data-page=connect] .join>.in{padding-block:0;min-height:24px}
 .icons .h-instagram{background:#C13584}.icons .h-youtube{background:#D4301F}
 body[data-page=connect] .r-boat,[data-page=connect] .r-boat{display:none}
-#work .use{margin:16px 0 0;font-size:14px;line-height:1.7}
+#work .use{word-break:keep-all;margin:16px 0 0;font-size:14px;line-height:1.7}
