@@ -254,3 +254,5 @@ h1,h2,h3,.lead,.hero .in>p,.ans p,.cats span,.btn span,.say p,figcaption,.steps 
 [data-page=connect] .join h2,[data-page=connect] .ml,[data-page=connect] .icons,[data-page=connect] .ml2{display:none}[data-page=connect] .join>.in{padding-block:0;min-height:24px}
 body[data-page=connect] .r-boat,[data-page=connect] .r-boat{display:none}
 #work .use{word-break:keep-all;margin:16px 0 0;font-size:14px;line-height:1.7}
+/* 年表：4件目からは、枠の中で上下に動かして見る（ページが長くならないように）。続きがある側に影が出る（2026-12-30） */
+.tracks ol{max-height:346px;overflow-y:auto;overscroll-behavior:auto;scrollbar-width:thin;scrollbar-color:var(--k) transparent;background:linear-gradient(#fff 40%,#fff0) 0 0/100% 48px no-repeat local,linear-gradient(#fff0,#fff 60%) 0 100%/100% 48px no-repeat local,linear-gradient(#16284A33,#16284A00) 0 0/100% 16px no-repeat scroll,linear-gradient(#16284A00,#16284A33) 0 100%/100% 16px no-repeat scroll,#fff}
