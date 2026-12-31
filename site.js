@@ -53,7 +53,7 @@ const ap=$('#apple'),ga=$('#gacha');if(ap&&sk){let last='';
   const p=document.createElement('p'),a=document.createElement('a'),b=document.createElement('button'),x=document.createElement('button');
   p.innerHTML=$('h3',c).innerHTML;a.href=$('a',c).getAttribute('href');a.className='btn';a.textContent='答えを読む';b.type=x.type='button';b.textContent='ほかのも見る';b.className='re';x.textContent='×';x.className='x';x.setAttribute('aria-label','閉じる');
   b.addEventListener('click',e=>{e.stopPropagation();roll();$('.re',ga).focus()});x.addEventListener('click',()=>{ga.hidden=true;from.focus()});
-  ga.replaceChildren(x,p,q,a,b);ga.hidden=false;$('.hint').hidden=true;
+  ga.replaceChildren(x,p,q,a,b);ga.hidden=false;
   if(!calm){ap.classList.remove('jump');ap.getBoundingClientRect();ap.classList.add('jump');ga.animate([{transform:'translateX(-50%) scale(.6)',opacity:0},{transform:'translateX(-50%) scale(1.05)',opacity:1,offset:.7},{transform:'translateX(-50%) scale(1)'}],{duration:280,easing:'ease-out'})}};
  ap.addEventListener('click',()=>{from=ap;roll()});ap.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();from=ap;roll()}});
  // フキダシも、すぐに記事へ飛ばさず、まずカードを開く
