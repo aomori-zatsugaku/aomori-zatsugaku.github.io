@@ -28,7 +28,7 @@ const w=$('#work');if(w){const T0=Date.now(),D=$('#workdone'),M=$('#workmsg'),B=
    w.reset();M.textContent='';w.hidden=true;D.hidden=false;D.focus({preventScroll:true});D.scrollIntoView({block:'center'})}
   catch{M.textContent='送信できませんでした。時間をおいて、もう一度お試しください。'}
   B.disabled=false})}
-const sl=$('#hot');if(sl){const P=$('#hotprev'),N=$('#hotnext'),go=d=>{const c=sl.children;sl.scrollBy({left:d*(c[1].offsetLeft-c[0].offsetLeft),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+const sl=$('#hot');for(const sl of $$('.slide')){const P=$('#'+sl.id+'prev'),N=$('#'+sl.id+'next'),go=d=>{const c=sl.children;sl.scrollBy({left:d*(c[1].offsetLeft-c[0].offsetLeft),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
  const st=()=>{P.disabled=sl.scrollLeft<8;N.disabled=sl.scrollLeft+sl.clientWidth>sl.scrollWidth-8};
  P.addEventListener('click',()=>go(-1));N.addEventListener('click',()=>go(1));sl.addEventListener('scroll',st,{passive:true});addEventListener('resize',st);
  sl.addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();go(d)}})}
@@ -44,7 +44,7 @@ const rk=document.body.dataset.rank,sk=$('#stock');if(rk&&sk&&sl)(async()=>{try{
  const C=$$('.crown',sl),cp=k=>has(k).cloneNode(true);
  sl.replaceChildren(...top.map((k,i)=>{const c=cp(k);c.prepend(C[i]);return c}));sl.scrollLeft=0;
  $('.bubs').replaceChildren(...top.slice(0,4).map(k=>sk.content.querySelector('[data-b="'+k+'"]').cloneNode(true)));
- $('#rest').replaceChildren(...D.filter(k=>!top.includes(k)).slice(0,6).map(cp));dispatchEvent(new Event('resize'))}catch{}})();
+ $('#rest').replaceChildren(...D.filter(k=>!top.includes(k)).slice(0,6).map(cp));$('#rest').scrollLeft=0;dispatchEvent(new Event('resize'))}catch{}})();
 // ---- 遊び心 ----
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,rnd=(a,b)=>a+Math.random()*(b-a);
 // りんごを押すと「なんで？」がひとつ出る
@@ -75,7 +75,7 @@ const ride=H=>{for(const o of riders){const b=o.w.getBoundingClientRect();if(!b.
 $$('.body>h2').forEach(h=>{const s=document.createElement('span');s.className='mk';s.append(...h.childNodes);h.append(s)});
 if('IntersectionObserver'in window){const io=new IntersectionObserver(E=>{let i=0;for(const e of E)if(e.isIntersecting){io.unobserve(e.target);if(e.target.className==='mk')e.target.classList.add('on');
   else if(!calm&&scrollY>40)e.target.animate([{transform:'translateY(38px) scale(.9) rotate('+(i%2?2:-2)+'deg)'},{transform:'translateY(-6px) scale(1.02)',offset:.65},{transform:'none'}],{duration:460,delay:70*i++,easing:'ease-out',fill:'backwards'})}},{rootMargin:'0px 0px -6% 0px'});
- $$('.mk,.cats li,#rest>li').forEach(x=>io.observe(x))}
+ $$('.mk,.cats li').forEach(x=>io.observe(x))}
 const pg=$('.prog');let tick=0;const move=()=>{tick=0;const H=innerHeight;
  if(!calm)for(const t of $$('.trail')){const b=t.getBoundingClientRect();if(!b.height||b.bottom<-50||b.top>H+50)continue;
   const k=Math.min(1,Math.max(0,(H*.92-b.top)/(H*.62))),m=$('img',t);m.style.offsetDistance=6+k*80+'%';m.style.rotate=Math.sin(k*26)*9+'deg';t.classList.toggle('end',k>=.98)}

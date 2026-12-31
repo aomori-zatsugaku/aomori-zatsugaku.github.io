@@ -263,3 +263,5 @@ body[data-page=connect] .r-boat,[data-page=connect] .r-boat{display:none}
 .catlead{max-width:680px;margin:14px auto 24px;text-align:left}.catlead p{word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}.catlead p+p{margin-top:.9em}
 /* 数字の囲み：長い数字があるときだけ、スマホで1列にする（build.py の wide） */
 @media(max-width:700px){.nums.wide{grid-template-columns:1fr}}
+/* まだある、青森のふしぎ：トップ5と同じ横スクロール */
+.more>.in:first-child{padding-bottom:0}.more>.in:last-child{padding-top:0}#rest{padding-top:22px}
